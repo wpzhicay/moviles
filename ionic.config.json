@@ -1,0 +1,7 @@
+{
+  "name": "router",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
